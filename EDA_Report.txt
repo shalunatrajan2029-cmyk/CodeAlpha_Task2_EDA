@@ -1,0 +1,39 @@
+CODEALPHA DATA ANALYTICS INTERNSHIP
+
+TASK 2: EXPLORATORY DATA ANALYSIS (EDA)
+
+Project: Books Dataset Analysis
+
+Objective:
+To explore and analyze book data using Python.
+
+Tools Used:
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+Dataset:
+Books to Scrape
+
+Data Columns:
+- Book Name
+- Price
+- Rating
+- Availability
+
+Analysis Performed:
+- Dataset structure analysis
+- Missing value checking
+- Duplicate checking
+- Price analysis
+- Rating analysis
+- Data visualization
+
+Visualizations:
+- Book Price Distribution
+- Book Rating Distribution
+
+Conclusion:
+EDA helped to understand book prices, ratings, and data patterns through statistical analysis and visualizations.
